@@ -6,10 +6,7 @@ Hi! I'm Madhumita, a technical writer with 5 years of experience working on user
 
 - ✅ [Hoppscotch Documentation](https://github.com/hoppscotch/docs/pull/123) – Beginner API Guide
 - ✅ [Feeder API Documentation](https://github.com/Madhumita96/feeder-api/pull/1) – Beginner API Guide (OAuth2, curl usage)
+- ✅ [Open-Meteo API Docs PR](https://github.com/open-meteo/open-meteo/pull/1385) – API Reference Documentation
 
 
-## 💼 Portfolio Goals
 
-- Contribute to 5+ API/Doc projects
-- Build clean, MSTP-aligned content
-- Explore DITA/XML projects
