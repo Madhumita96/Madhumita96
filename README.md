@@ -1,6 +1,6 @@
 # 👩‍💻 Madhumita Halder – Technical Writer
 
-Hi! I'm Madhumita, a technical writer with 5 years of experience working on user manuals, API guides, and product documentation.
+Hi! I'm Madhumita, a technical writer with close to 6 years of experience working on user manuals, API guides, and product documentation.
 
 ## 🔧 Open Source Contributions
 
