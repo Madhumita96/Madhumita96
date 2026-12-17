@@ -1,4 +1,4 @@
-# 👩‍💻 Madhumita Halder – Senior Technical Writer
+# 👩‍💻 Madhumita Halder – Senior Technical Writer (Content Engineer)
 
 Hi! I'm Madhumita, a Senior Technical Writer with 6+ years of experience creating structured, user-focused documentation for enterprise software, SaaS and fintech products. I work on API references, developer guides, user manuals and product documentation, and I like making documentation operations faster through automation.
 
@@ -9,7 +9,9 @@ Hi! I'm Madhumita, a Senior Technical Writer with 6+ years of experience creatin
 ## ✨ Highlights
 
 - 🏆 Spotlight Award at Wells Fargo for outstanding performance and leadership on high-impact documentation projects
-- 🤖 Built an AI-powered documentation agent (Python, OpenCode) that integrates with Jira and Azure DevOps to automate documentation workflows
+- 🤖 At SAI360: built multi-agent AI orchestration (Python, OpenCode, MCP) connected to Aha!, Jira, Confluence and Azure DevOps, so documentation gaps surface earlier
+- 🎭 Built a Playwright MCP agent that captures product behavior for documentation, reducing manual walkthroughs
+- 🔎 Set up a centralized documentation portal with RAG-based AI search, so users get direct answers
 - 📚 Docs-as-code, DITA/XML and API documentation for enterprise platforms
 
 ## 🧰 Tools
