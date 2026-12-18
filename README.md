@@ -24,10 +24,11 @@ Hi! I'm Madhumita, a Senior Technical Writer with 6+ years of experience creatin
 ## 📝 Writing Samples
 
 - [API reference and getting-started guide samples](https://github.com/Madhumita96/MH-Repo)
-- [Patient medical data API docs](https://github.com/Madhumita96/patient-medical-api-docs)
+- [Patient medical data API docs](https://github.com/Madhumita96/patient-medical-api-docs) – five-endpoint reference with sample data
+- [Hoppscotch user guide](https://github.com/Madhumita96/hoppscotch-docs) – Docusaurus documentation site
 
-## 🔧 Open Source Contributions
+## 🔧 Open-Source Documentation Work
 
-- ✅ [Hoppscotch Documentation](https://github.com/hoppscotch/docs/pull/123) – Beginner API Guide
-- ✅ [Feeder API Documentation](https://github.com/Madhumita96/feeder-api/pull/1) – Beginner API Guide (OAuth2, curl usage)
-- ✅ [Open-Meteo API Docs PR](https://github.com/open-meteo/open-meteo/pull/1385) – API Reference Documentation
+- [Hoppscotch beginner guide](https://github.com/Madhumita96/docs/pull/1) – send your first API request
+- [Feeder API beginner guide](https://github.com/Madhumita96/feeder-api/pull/1) – OAuth2 and curl walkthrough
+- [Open-Meteo API reference](https://github.com/open-meteo/open-meteo/pull/1385) – reference documentation submitted to the project
